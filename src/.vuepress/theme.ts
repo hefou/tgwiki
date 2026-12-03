@@ -10,13 +10,13 @@ export default hopeTheme({
   },
   logo: "/assets/icon/logo.svg",
   logoDark: "/assets/icon/logo2.svg",
-  repo: "tgnav/tgwiki",
+  repo: "hefou/tgwiki",
   docsDir: "src",
   copyright: false,
   breadcrumb: false,
   navbar,   // 导航栏
   sidebar,  // 侧边栏
-  footer: "Copyright © 2026 <a href='https://wiki.tgnav.org/' target='_blank'>TGwiki</a> by <a href='https://www.tgnav.org/' target='_blank'>TGNAV</a><br/><span id='busuanzi_container_site_pv'>本站总访问量：<span id='busuanzi_value_site_pv'></span>次</span>",  // 页脚
+  footer: "Copyright © 2026 <a href='https://hefou.github.io/tgwiki/' target='_blank'>TGwiki</a><br/><span id='busuanzi_container_site_pv'>本站总访问量：<span id='busuanzi_value_site_pv'></span>次</span>",  // 页脚
   displayFooter: true,
   fullscreen: true,
   // 加密配置
@@ -123,17 +123,17 @@ export default hopeTheme({
       {
         path: "/",
         title: "TGwiki已更新",
-        content: "我们更新了文档内容并启用了新域名：wiki.tgnav.org。<br/>TGwiki维护需要巨大成本，欢迎您在条件允许范围内赞助我们。",
+        content: "我们更新了文档内容，欢迎您在条件允许范围内赞助我们。",
         actions: [
           {
             text: "赞助我们",
             type: "primary",
-            link: "https://www.tgnav.org/donate/",
+            link: "https://hefung.github.io/sponsor.html",
           },
           {
             text: "关注Twitter",
             type: "default",
-            link: "https://www.twitter.com/TGNAVteam",
+            link: "https://www.x.com/hefun",
           },
         ],
       },
