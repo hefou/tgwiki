@@ -9,9 +9,7 @@ const frontmatter = usePageFrontmatter();
   <Layout>
     <template #sidebarTop v-if="!frontmatter.home && frontmatter.sidebar !== false">
       <div class="sidebar-top-box">
-        <a href="https://fxvpn.app/zh/register?inviteCode=bXhcpt" target="_blank" rel="noopener noreferrer">
-          <img class="sidebar-top-img" src="/assets/feixing.jpg" alt="飞星VPN" />
-        </a>
+        
       </div>
     </template>
     <!-- 通过 contentBefore 插槽在 Markdown 内容前添加内容-->
