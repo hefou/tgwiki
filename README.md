@@ -1,6 +1,6 @@
 # TGwiki - Telegram知识库
 
-** TGwiki是Telegram Wiki的缩写，旨在打造一个开放、协作的Telegram知识库体系。**
+**TGwiki是Telegram Wiki的缩写，旨在打造一个开放、协作的Telegram知识库体系。**
 
 ### 简介
 
