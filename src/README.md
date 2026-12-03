@@ -20,9 +20,9 @@ actions:
     icon: lightbulb
     link: ./guide.html
     type: primary
-  - text: TGNAV
+  - text: vodtv.cn
     icon: link
-    link: https://www.tgnav.org/
+    link: https://www.vodtv.cn/
 
 highlights:
   - header: 特性
@@ -364,6 +364,6 @@ highlights:
         icon: circle-question
         link: /faq.html
 
-footer: Copyright © 2026 <a href="https://wiki.tgnav.org/" target="_blank">TGwiki</a> by <a href="https://www.tgnav.org/" target="_blank">TGNAV</a><br/><span id="busuanzi_container_site_pv">本站总访问量：<span id="busuanzi_value_site_pv"></span>次</span>
+footer: Copyright © 2026 <a href="https://hefou.github.io/tgwiki/" target="_blank">TGwiki</a> <br/><span id="busuanzi_container_site_pv">本站总访问量：<span id="busuanzi_value_site_pv"></span>次</span>
 ---
 
