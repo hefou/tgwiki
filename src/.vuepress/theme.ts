@@ -4,7 +4,7 @@ import navbar from "./navbar.js";
 import sidebar from "./sidebar.js";
 
 export default hopeTheme({
-  hostname: "https://wiki.tgnav.org",
+  hostname: "https://hefou.github.io/tgwiki/",
   author: {
     name: "TGwiki",
   },
