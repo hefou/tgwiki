@@ -144,10 +144,5 @@ export default navbar([
         link: "/pornios.html"
       },
     ],
-  },
-  {
-    text: "TGNAV",
-    icon: "compass",
-    link: "https://www.tgnav.org/"
   }
 ]);
